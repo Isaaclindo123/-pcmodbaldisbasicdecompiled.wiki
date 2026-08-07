@@ -4,7 +4,7 @@ This Baldi don't cause a crythical damage in your machine, it just cause a certa
 # Where do I start
 To learn more of the Baldi's Basic and how you win, go to the [wiki of the baldi's basic](https://baldis-basics-in-education-and-learning.fandom.com/wiki/Baldi's_Basics_Wiki) and learn more, because this mod is like this, but some sfxs is altered to my voice.
 
-# And is that
+# And, is that!!!
 To learn more, go to other wikis.
 
 
