@@ -15,7 +15,8 @@ w = Wiki (version)
 ```diff
 - w1.0 Inicial Edition
 - w1.0.1 Added the SPOILER wiki link, a caption and the commits
-+ w.1.0.2 Fixed an spelling error in w.1.0 and fixed the "`" missing
+- w1.0.2 Fixed an spelling error in w1.0 and fixed the "`" missing
++ w1.0.2.1 Fixed an other error, but in the w of the w1.0.2 and others errors in that version
 ```
 
 
