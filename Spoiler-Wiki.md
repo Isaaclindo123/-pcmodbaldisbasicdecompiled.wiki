@@ -1,5 +1,5 @@
 # Welcome to Spoiler wiki
-In this wiki, we speak to the "payloads" of the [jokevirus](https://docs.trendmicro.com/all/ent/imsec/v1.6/en-us/imsec_1.6_olh/Joke-Programs.html) of the exe file in odds, and all of the code and the odds folder.
+In this wiki, we speak to the "payloads" of the [jokevirus](https://docs.trendmicro.com/all/ent/imsec/v1.6/en-us/imsec_1.6_olh/Joke-Programs.html) of the exe file in odds, all of the code in the odds folder and all textures and sfxs that I changed.
 
 # About the exe and the joke virus
 The exe (made in python) is executed by a file in the source code of the baldi, called GameController.cs (or like this) and this exe, execute 1 file in [vbscript](https://en.wikipedia.org/wiki/VBScript) that execute more 2 files. The first is the YFAE.vbs and error.vbs & l.mp3 is the 2 files.
@@ -156,7 +156,8 @@ w = Wiki (version)
 
 ```diff
 - w.1.0 Inicial edition
-+ w.1.0.1 Added a caption and versions
+- w.1.0.1 Added a caption and versions
++ w.1.0.2 Added more info about the wiki
 ```
 
 
