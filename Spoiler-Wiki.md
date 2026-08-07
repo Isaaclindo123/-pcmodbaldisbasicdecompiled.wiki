@@ -146,10 +146,17 @@ Some textures is altered in the game, and sfxs.
 The textures and sfxs is anexed [here](https://github.com/user-attachments/files/30841701/texturesandsfxs.zip), at zip file
 
 And is that!!!
+
+# Caption
+```
+w = Wiki (version)
+```
+
 # Commits
 
 ```diff
-+ Inicial edition
+- w.1.0 Inicial edition
++ w.1.0.1 Added a caption and versions
 ```
 
 
