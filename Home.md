@@ -13,7 +13,9 @@ w = Wiki (version)
 ```
 # Commits
 ```diff
-- w1.0 Inicial Release
-+ w1.0.1 Added the SPOILER wiki link, a caption and the commits
+- w1.0 Inicial Edition
+- w1.0.1 Added the SPOILER wiki link, a caption and the commits
++ w.1.0.2 Fixed an spelling error in w.1.0 and fixed the "`" missing
+```
 
 
